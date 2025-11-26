@@ -2,7 +2,6 @@
 id: createAsyncStoragePersister
 title: createAsyncStoragePersister
 ---
-
 ## Installation
 
 This utility comes as a separate package and is available under the `'@tanstack/query-async-storage-persister'` import.

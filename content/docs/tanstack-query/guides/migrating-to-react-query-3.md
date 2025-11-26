@@ -2,7 +2,6 @@
 id: migrating-to-react-query-3
 title: Migrating to React Query 3
 ---
-
 Previous versions of React Query were awesome and brought some amazing new features, more magic, and an overall better experience to the library. They also brought on massive adoption and likewise a lot of refining fire (issues/contributions) to the library and brought to light a few things that needed more polish to make the library even better. v3 contains that very polish.
 
 ## Overview

@@ -2,7 +2,6 @@
 id: placeholder-query-data
 title: Placeholder Query Data
 ---
-
 ## What is placeholder data?
 
 Placeholder data allows a query to behave as if it already has data, similar to the `initialData` option, but **the data is not persisted to the cache**. This comes in handy for situations where you have enough partial (or fake) data to render the query successfully while the actual data is fetched in the background.
@@ -20,8 +19,6 @@ When we use `placeholderData`, our Query will not be in a `pending` state - it w
 
 ## Placeholder Data as a Value
 
-[//]: # 'ExampleValue'
-
 ```tsx
 function Todos() {
   const result = useQuery({
@@ -31,9 +28,6 @@ function Todos() {
   })
 }
 ```
-
-[//]: # 'ExampleValue'
-[//]: # 'Memoization'
 
 ### Placeholder Data Memoization
 
@@ -50,13 +44,9 @@ function Todos() {
 }
 ```
 
-[//]: # 'Memoization'
-
 ## Placeholder Data as a Function
 
 `placeholderData` can also be a function, where you can get access to the data and Query meta information of a "previous" successful Query. This is useful for situations where you want to use the data from one query as the placeholder data for another query. When the QueryKey changes, e.g. from `['todos', 1]` to `['todos', 2]`, we can keep displaying "old" data instead of having to show a loading spinner while data is _transitioning_ from one Query to the next. For more information, see [Paginated Queries](../paginated-queries.md).
-
-[//]: # 'ExampleFunction'
 
 ```tsx
 const result = useQuery({
@@ -66,13 +56,9 @@ const result = useQuery({
 })
 ```
 
-[//]: # 'ExampleFunction'
-
 ### Placeholder Data from Cache
 
 In some circumstances, you may be able to provide the placeholder data for a query from the cached result of another. A good example of this would be searching the cached data from a blog post list query for a preview version of the post, then using that as the placeholder data for your individual post query:
-
-[//]: # 'ExampleCache'
 
 ```tsx
 function BlogPost({ blogPostId }) {
@@ -91,11 +77,6 @@ function BlogPost({ blogPostId }) {
 }
 ```
 
-[//]: # 'ExampleCache'
-[//]: # 'Materials'
-
 ## Further reading
 
 For a comparison between `Placeholder Data` and `Initial Data`, see the [article by TkDodo](https://tkdodo.eu/blog/placeholder-and-initial-data-in-react-query).
-
-[//]: # 'Materials'

@@ -2,7 +2,6 @@
 id: filters
 title: Filters
 ---
-
 Some methods within TanStack Query accept a `QueryFilters` or `MutationFilters` object.
 
 ## `Query Filters`

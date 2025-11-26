@@ -2,7 +2,6 @@
 id: useSuspenseInfiniteQuery
 title: useSuspenseInfiniteQuery
 ---
-
 ```tsx
 const result = useSuspenseInfiniteQuery(options)
 ```

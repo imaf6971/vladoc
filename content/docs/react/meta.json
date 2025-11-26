@@ -1,0 +1,12 @@
+{
+  "title": "React",
+  "pages": [
+    "learn",
+    "reference",
+    "community",
+    "blog",
+    "warnings",
+    "errors",
+    "versions"
+  ]
+}

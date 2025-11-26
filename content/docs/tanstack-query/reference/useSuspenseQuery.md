@@ -2,7 +2,6 @@
 id: useSuspenseQuery
 title: useSuspenseQuery
 ---
-
 ```tsx
 const result = useSuspenseQuery(options)
 ```

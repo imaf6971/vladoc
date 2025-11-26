@@ -2,7 +2,6 @@
 id: useIsFetching
 title: useIsFetching
 ---
-
 `useIsFetching` is an optional hook that returns the `number` of the queries that your application is loading or fetching in the background (useful for app-wide loading indicators).
 
 ```tsx

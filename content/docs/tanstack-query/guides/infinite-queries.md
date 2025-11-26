@@ -2,7 +2,6 @@
 id: infinite-queries
 title: Infinite Queries
 ---
-
 Rendering lists that can additively "load more" data onto an existing set of data or "infinite scroll" is also a very common UI pattern. TanStack Query supports a useful version of `useQuery` called `useInfiniteQuery` for querying these types of lists.
 
 When using `useInfiniteQuery`, you'll notice a few things are different:
@@ -39,8 +38,6 @@ With this information, we can create a "Load More" UI by:
 - Waiting for `useInfiniteQuery` to request the first group of data by default
 - Returning the information for the next query in `getNextPageParam`
 - Calling `fetchNextPage` function
-
-[//]: # 'Example'
 
 ```tsx
 import { useInfiniteQuery } from '@tanstack/react-query'
@@ -97,8 +94,6 @@ function Projects() {
 }
 ```
 
-[//]: # 'Example'
-
 It's essential to understand that calling `fetchNextPage` while an ongoing fetch is in progress runs the risk of overwriting data refreshes happening in the background. This situation becomes particularly critical when rendering a list and triggering `fetchNextPage` simultaneously.
 
 Remember, there can only be a single ongoing fetch for an InfiniteQuery. A single cache entry is shared for all pages, attempting to fetch twice simultaneously might lead to data overwrites.
@@ -107,13 +102,9 @@ If you intend to enable simultaneous fetching, you can utilize the `{ cancelRefe
 
 To ensure a seamless querying process without conflicts, it's highly recommended to verify that the query is not in an `isFetching` state, especially if the user won't directly control that call.
 
-[//]: # 'Example1'
-
 ```jsx
 <List onEndReached={() => hasNextPage && !isFetching && fetchNextPage()} />
 ```
-
-[//]: # 'Example1'
 
 ## What happens when an infinite query needs to be refetched?
 
@@ -122,8 +113,6 @@ When an infinite query becomes `stale` and needs to be refetched, each group is 
 ## What if I want to implement a bi-directional infinite list?
 
 Bi-directional lists can be implemented by using the `getPreviousPageParam`, `fetchPreviousPage`, `hasPreviousPage` and `isFetchingPreviousPage` properties and functions.
-
-[//]: # 'Example3'
 
 ```tsx
 useInfiniteQuery({
@@ -135,13 +124,9 @@ useInfiniteQuery({
 })
 ```
 
-[//]: # 'Example3'
-
 ## What if I want to show the pages in reversed order?
 
 Sometimes you may want to show the pages in reversed order. If this is case, you can use the `select` option:
-
-[//]: # 'Example4'
 
 ```tsx
 useInfiniteQuery({
@@ -154,13 +139,9 @@ useInfiniteQuery({
 })
 ```
 
-[//]: # 'Example4'
-
 ## What if I want to manually update the infinite query?
 
 ### Manually removing first page:
-
-[//]: # 'Example5'
 
 ```tsx
 queryClient.setQueryData(['projects'], (data) => ({
@@ -169,11 +150,7 @@ queryClient.setQueryData(['projects'], (data) => ({
 }))
 ```
 
-[//]: # 'Example5'
-
 ### Manually removing a single value from an individual page:
-
-[//]: # 'Example6'
 
 ```tsx
 const newPagesArray =
@@ -187,11 +164,7 @@ queryClient.setQueryData(['projects'], (data) => ({
 }))
 ```
 
-[//]: # 'Example6'
-
 ### Keep only the first page:
-
-[//]: # 'Example7'
 
 ```tsx
 queryClient.setQueryData(['projects'], (data) => ({
@@ -199,8 +172,6 @@ queryClient.setQueryData(['projects'], (data) => ({
   pageParams: data.pageParams.slice(0, 1),
 }))
 ```
-
-[//]: # 'Example7'
 
 Make sure to always keep the same data structure of pages and pageParams!
 
@@ -215,8 +186,6 @@ The solution is to use a "Limited Infinite Query". This is made possible by usin
 
 In the following example only 3 pages are kept in the query data pages array. If a refetch is needed, only 3 pages will be refetched sequentially.
 
-[//]: # 'Example8'
-
 ```tsx
 useInfiniteQuery({
   queryKey: ['projects'],
@@ -228,13 +197,9 @@ useInfiniteQuery({
 })
 ```
 
-[//]: # 'Example8'
-
 ## What if my API doesn't return a cursor?
 
 If your API doesn't return a cursor, you can use the `pageParam` as a cursor. Because `getNextPageParam` and `getPreviousPageParam` also get the `pageParam`of the current page, you can use it to calculate the next / previous page param.
-
-[//]: # 'Example9'
 
 ```tsx
 return useInfiniteQuery({
@@ -256,11 +221,6 @@ return useInfiniteQuery({
 })
 ```
 
-[//]: # 'Example9'
-[//]: # 'Materials'
-
 ## Further reading
 
 To get a better understanding of how Infinite Queries work under the hood, see the article [How Infinite Queries work](https://tkdodo.eu/blog/how-infinite-queries-work).
-
-[//]: # 'Materials'

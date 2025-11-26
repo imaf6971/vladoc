@@ -1,0 +1,9 @@
+{
+  "title": "Rules of React",
+  "pages": [
+    "index",
+    "components-and-hooks-must-be-pure",
+    "react-calls-components-and-hooks",
+    "rules-of-hooks"
+  ]
+}

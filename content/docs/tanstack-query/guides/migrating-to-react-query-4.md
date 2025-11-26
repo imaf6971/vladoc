@@ -2,7 +2,6 @@
 id: migrating-to-react-query-4
 title: Migrating to React Query 4
 ---
-
 ## Breaking Changes
 
 v4 is a major version, so there are some breaking changes to be aware of:

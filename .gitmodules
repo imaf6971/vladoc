@@ -1,0 +1,9 @@
+[submodule "docs-upstream/react.dev"]
+	path = docs-upstream/react.dev
+	url = https://github.com/reactjs/react.dev.git
+[submodule "docs-upstream/next.js"]
+	path = docs-upstream/next.js
+	url = https://github.com/vercel/next.js.git
+[submodule "docs-upstream/tanstack-query"]
+	path = docs-upstream/tanstack-query
+	url = https://github.com/TanStack/query.git

@@ -6,15 +6,22 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "sync-docs": "tsx scripts/sync-docs.ts",
+    "sync-docs:react": "tsx scripts/sync-docs.ts react",
+    "sync-docs:nextjs": "tsx scripts/sync-docs.ts nextjs",
+    "sync-docs:tanstack": "tsx scripts/sync-docs.ts tanstack-query",
+    "update-submodules": "git submodule update --remote --merge",
+    "sync-all": "npm run update-submodules && npm run sync-docs"
   },
   "dependencies": {
+    "@codesandbox/sandpack-react": "^2.20.0",
     "@types/mdx": "^2.0.13",
     "clsx": "^2.1.1",
     "fumadocs-core": "^16.0.14",
     "fumadocs-mdx": "^14.0.2",
     "fumadocs-ui": "^16.0.14",
-    "next": "16.0.3",
+    "next": "^16.0.4",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
@@ -24,8 +31,11 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.0.3",
+    "eslint-config-next": "^16.0.4",
+    "glob": "^13.0.0",
+    "gray-matter": "^4.0.3",
     "tailwindcss": "^4",
+    "tsx": "^4.20.6",
     "typescript": "^5"
   }
 }

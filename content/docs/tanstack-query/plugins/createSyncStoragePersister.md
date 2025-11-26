@@ -2,7 +2,6 @@
 id: createSyncStoragePersister
 title: createSyncStoragePersister
 ---
-
 ## Deprecated
 
 This plugin is deprecated and will be removed in the next major version.

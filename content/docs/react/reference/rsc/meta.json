@@ -1,0 +1,10 @@
+{
+  "title": "React Server Components",
+  "pages": [
+    "server-components",
+    "server-functions",
+    "directives",
+    "use-client",
+    "use-server"
+  ]
+}

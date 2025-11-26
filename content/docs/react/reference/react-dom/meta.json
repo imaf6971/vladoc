@@ -1,0 +1,19 @@
+{
+  "title": "react-dom",
+  "pages": [
+    "index",
+    "hooks",
+    "components",
+    "createPortal",
+    "flushSync",
+    "preconnect",
+    "prefetchDNS",
+    "preinit",
+    "preinitModule",
+    "preload",
+    "preloadModule",
+    "client",
+    "server",
+    "static"
+  ]
+}

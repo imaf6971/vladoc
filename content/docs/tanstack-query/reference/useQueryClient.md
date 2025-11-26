@@ -2,7 +2,6 @@
 id: useQueryClient
 title: useQueryClient
 ---
-
 The `useQueryClient` hook returns the current `QueryClient` instance.
 
 ```tsx

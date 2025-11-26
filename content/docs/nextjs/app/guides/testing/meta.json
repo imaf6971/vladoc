@@ -1,0 +1,9 @@
+{
+  "title": "Testing",
+  "pages": [
+    "cypress",
+    "jest",
+    "playwright",
+    "vitest"
+  ]
+}

@@ -2,7 +2,6 @@
 id: createPersister
 title: experimental_createQueryPersister
 ---
-
 ## Installation
 
 This utility comes as a separate package and is available under the `'@tanstack/query-persist-client-core'` import.

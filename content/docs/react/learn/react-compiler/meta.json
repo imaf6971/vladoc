@@ -1,0 +1,10 @@
+{
+  "title": "React Compiler",
+  "pages": [
+    "index",
+    "introduction",
+    "installation",
+    "incremental-adoption",
+    "debugging"
+  ]
+}

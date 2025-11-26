@@ -1,0 +1,9 @@
+{
+  "title": "Architecture",
+  "pages": [
+    "accessibility",
+    "fast-refresh",
+    "nextjs-compiler",
+    "supported-browsers"
+  ]
+}

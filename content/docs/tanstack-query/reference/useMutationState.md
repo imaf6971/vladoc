@@ -2,7 +2,6 @@
 id: useMutationState
 title: useMutationState
 ---
-
 `useMutationState` is a hook that gives you access to all mutations in the `MutationCache`. You can pass `filters` to it to narrow down your mutations, and `select` to transform the mutation state.
 
 **Example 1: Get all variables of all running mutations**

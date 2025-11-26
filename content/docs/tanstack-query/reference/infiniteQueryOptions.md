@@ -2,7 +2,6 @@
 id: infiniteQueryOptions
 title: infiniteQueryOptions
 ---
-
 ```tsx
 infiniteQueryOptions({
   queryKey,

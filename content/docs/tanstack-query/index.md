@@ -2,7 +2,6 @@
 id: tanstack-query
 title: TanStack Query
 ---
-
 TanStack Query (formerly known as React Query) is often described as the missing data-fetching library for web applications, but in more technical terms, it makes **fetching, caching, synchronizing and updating server state** in your web applications a breeze.
 
 ## Motivation
@@ -40,8 +39,6 @@ On a more technical note, TanStack Query will likely:
 - Have a direct impact on your end-users by making your application feel faster and more responsive than ever before
 - Potentially help you save on bandwidth and increase memory performance
 
-[//]: # "Example"
-
 ## Enough talk, show me some code already!
 
 In the example below, you can see TanStack Query in its most basic and simple form being used to fetch the GitHub stats for the TanStack Query GitHub project itself:
@@ -53,50 +50,45 @@ import {
   QueryClient,
   QueryClientProvider,
   useQuery,
-} from "@tanstack/react-query";
+} from '@tanstack/react-query'
 
-const queryClient = new QueryClient();
+const queryClient = new QueryClient()
 
 export default function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <Example />
     </QueryClientProvider>
-  );
+  )
 }
 
 function Example() {
   const { isPending, error, data } = useQuery({
-    queryKey: ["repoData"],
+    queryKey: ['repoData'],
     queryFn: () =>
-      fetch("https://api.github.com/repos/TanStack/query").then((res) =>
-        res.json()
+      fetch('https://api.github.com/repos/TanStack/query').then((res) =>
+        res.json(),
       ),
-  });
+  })
 
-  if (isPending) return "Loading...";
+  if (isPending) return 'Loading...'
 
-  if (error) return "An error has occurred: " + error.message;
+  if (error) return 'An error has occurred: ' + error.message
 
   return (
     <div>
       <h1>{data.name}</h1>
       <p>{data.description}</p>
-      <strong>👀 {data.subscribers_count}</strong>{" "}
-      <strong>✨ {data.stargazers_count}</strong>{" "}
+      <strong>👀 {data.subscribers_count}</strong>{' '}
+      <strong>✨ {data.stargazers_count}</strong>{' '}
       <strong>🍴 {data.forks_count}</strong>
     </div>
-  );
+  )
 }
 ```
-
-[//]: # "Example"
-[//]: # "Materials"
 
 ## You talked me into it, so what now?
 
 - Consider taking the official [TanStack Query Course](https://query.gg?s=tanstack) (or buying it for your whole team!)
-- Learn TanStack Query at your own pace with our amazingly thorough [Walkthrough Guide](../installation.md) and [API Reference](../reference/useQuery.md)
+- Learn TanStack Query at your own pace with our amazingly thorough [Walkthrough Guide](./installation.md) and [API Reference](./reference/useQuery.md)
 - See the Article [Why You Want React Query](https://tkdodo.eu/blog/why-you-want-react-query).
-
-[//]: # "Materials"

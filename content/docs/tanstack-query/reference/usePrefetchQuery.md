@@ -2,7 +2,6 @@
 id: usePrefetchQuery
 title: usePrefetchQuery
 ---
-
 ```tsx
 usePrefetchQuery(options)
 ```

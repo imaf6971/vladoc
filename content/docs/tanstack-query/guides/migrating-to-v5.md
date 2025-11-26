@@ -2,7 +2,6 @@
 id: migrating-to-tanstack-query-5
 title: Migrating to TanStack Query v5
 ---
-
 ## Breaking Changes
 
 v5 is a major version, so there are some breaking changes to be aware of:
@@ -371,8 +370,6 @@ To understand the reasoning behind this change checkout the [v5 roadmap discussi
 
 because it also hashes mutation keys and can be used inside the `predicate` functions of `useIsMutating` and `useMutationState`, which gets mutations passed.
 
-[//]: # 'FrameworkSpecificBreakingChanges'
-
 ### The minimum required React version is now 18.0
 
 React Query v5 requires React 18.0 or later. This is because we are using the new `useSyncExternalStore` hook, which is only available in React 18.0 and later. Previously, we have been using the shim provided by React.
@@ -412,7 +409,6 @@ This last change is technically a breaking one, and was made so we don't prematu
 - import { Hydrate } from '@tanstack/react-query' // [!code --]
 + import { HydrationBoundary } from '@tanstack/react-query' // [!code ++]
 
-
 - <Hydrate state={dehydratedState}> // [!code --]
 + <HydrationBoundary state={dehydratedState}> // [!code ++]
   <App />
@@ -446,8 +442,6 @@ queryClient.setQueryDefaults(['todo', 'detail'], {
 ```
 
 Note that in this specific example, `retry: true` was added to the `['todo', 'detail']` registration to counteract it now inheriting `retry: false` from the more general registration. The specific changes needed to maintain exact behavior will vary depending on your defaults.
-
-[//]: # 'FrameworkSpecificBreakingChanges'
 
 ## New Features 🚀
 
@@ -504,8 +498,6 @@ See the [useQueries docs](../../reference/useQueries.md#combine) for more detail
 
 See the [experimental_createPersister docs](../../plugins/createPersister.md) for more details.
 
-[//]: # 'FrameworkSpecificNewFeatures'
-
 ### Typesafe way to create Query Options
 
 See the [TypeScript docs](../../typescript.md#typing-query-options) for more details.
@@ -525,5 +517,3 @@ const { data: post } = useSuspenseQuery({
 The experimental `suspense: boolean` flag on the query hooks has been removed.
 
 You can read more about them in the [suspense docs](../suspense.md).
-
-[//]: # 'FrameworkSpecificNewFeatures'

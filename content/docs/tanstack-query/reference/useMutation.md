@@ -2,7 +2,6 @@
 id: useMutation
 title: useMutation
 ---
-
 ```tsx
 const {
   data,

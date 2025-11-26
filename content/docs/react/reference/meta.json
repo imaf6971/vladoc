@@ -1,0 +1,14 @@
+{
+  "title": "API Reference",
+  "pages": [
+    "react",
+    "rsc",
+    "rules",
+    "react-dom",
+    "react-compiler",
+    "eslint-plugin-react-hooks",
+    "dev-tools"
+  ],
+  "root": true,
+  "description": "API reference and detailed documentation"
+}

@@ -2,7 +2,6 @@
 id: useIsMutating
 title: useIsMutating
 ---
-
 `useIsMutating` is an optional hook that returns the `number` of mutations that your application is fetching (useful for app-wide loading indicators).
 
 ```tsx

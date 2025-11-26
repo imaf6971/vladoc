@@ -2,7 +2,6 @@
 id: caching
 title: Caching Examples
 ---
-
 > Please thoroughly read the [Important Defaults](../important-defaults.md) before reading this guide
 
 ## Basic Example

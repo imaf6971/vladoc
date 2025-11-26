@@ -2,7 +2,6 @@
 id: render-optimizations
 title: Render Optimizations
 ---
-
 React Query applies a couple of optimizations automatically to ensure that your components only re-render when they actually need to. This is done by the following means:
 
 ## structural sharing

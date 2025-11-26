@@ -1,0 +1,12 @@
+{
+  "title": "Routing",
+  "pages": [
+    "pages-and-layouts",
+    "dynamic-routes",
+    "linking-and-navigating",
+    "custom-app",
+    "custom-document",
+    "api-routes",
+    "custom-error"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Components",
+  "pages": [
+    "common",
+    "form",
+    "input",
+    "link",
+    "meta",
+    "option",
+    "progress",
+    "script",
+    "select",
+    "style",
+    "textarea",
+    "title"
+  ]
+}

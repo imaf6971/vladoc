@@ -2,7 +2,6 @@
 id: persistQueryClient
 title: persistQueryClient
 ---
-
 This is set of utilities for interacting with "persisters" which save your queryClient for later use. Different **persisters** can be used to store your client and cache to many different storage layers.
 
 ## Build Persisters

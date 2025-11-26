@@ -2,7 +2,6 @@
 id: ssr
 title: Server Rendering & Hydration
 ---
-
 In this guide you'll learn how to use React Query with server rendering.
 
 See the guide on [Prefetching & Router Integration](../prefetching.md) for some background. You might also want to check out the [Performance & Request Waterfalls guide](../request-waterfalls.md) before that.

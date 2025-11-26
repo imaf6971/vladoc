@@ -2,7 +2,6 @@
 id: devtools
 title: Devtools
 ---
-
 Wave your hands in the air and shout hooray because React Query comes with dedicated devtools! 🥳
 
 When you begin your React Query journey, you'll want these devtools by your side. They help visualize all the inner workings of React Query and will likely save you hours of debugging if you find yourself in a pinch!

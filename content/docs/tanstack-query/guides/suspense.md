@@ -2,7 +2,6 @@
 id: suspense
 title: Suspense
 ---
-
 React Query can also be used with React's Suspense for Data Fetching APIs. For this, we have dedicated hooks:
 
 - [useSuspenseQuery](../../reference/useSuspenseQuery.md)

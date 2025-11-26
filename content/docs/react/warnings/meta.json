@@ -1,0 +1,11 @@
+{
+  "title": "Warnings",
+  "pages": [
+    "invalid-aria-prop",
+    "invalid-hook-call-warning",
+    "react-dom-test-utils",
+    "react-test-renderer",
+    "special-props",
+    "unknown-prop"
+  ]
+}

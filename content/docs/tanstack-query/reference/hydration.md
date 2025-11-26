@@ -2,7 +2,6 @@
 id: hydration
 title: hydration
 ---
-
 ## `dehydrate`
 
 `dehydrate` creates a frozen representation of a `cache` that can later be hydrated with `HydrationBoundary` or `hydrate`. This is useful for passing prefetched queries from server to client or persisting queries to localStorage or other persistent locations. It only includes currently successful queries by default.
@@ -98,8 +97,6 @@ hydrate(queryClient, dehydratedState, options)
 
 If the queries you're trying to hydrate already exist in the queryCache, `hydrate` will only overwrite them if the data is newer than the data present in the cache. Otherwise, it will **not** get applied.
 
-[//]: # 'HydrationBoundary'
-
 ## `HydrationBoundary`
 
 `HydrationBoundary` adds a previously dehydrated state into the `queryClient` that would be returned by `useQueryClient()`. If the client already contains data, the new queries will be intelligently merged based on update timestamp.
@@ -124,5 +121,3 @@ function App() {
     - The default query options to use for the hydrated queries.
   - `queryClient?: QueryClient`
     - Use this to use a custom QueryClient. Otherwise, the one from the nearest context will be used.
-
-[//]: # 'HydrationBoundary'

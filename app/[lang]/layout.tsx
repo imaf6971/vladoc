@@ -7,6 +7,11 @@ const { provider } = defineI18nUI(i18n, {
   translations: {
     ru: {
       displayName: "Русский",
+      search: "Поиск",
+      chooseLanguage: "Выбрать язык",
+      nextPage: "Следующая страница",
+      previousPage: "Предыдущая страница",
+      toc: "Содержание",
     },
     en: {
       displayName: "English",

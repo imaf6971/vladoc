@@ -2,10 +2,7 @@
 id: query-invalidation
 title: Query Invalidation
 ---
-
 Waiting for queries to become stale before they are fetched again doesn't always work, especially when you know for a fact that a query's data is out of date because of something the user has done. For that purpose, the `QueryClient` has an `invalidateQueries` method that lets you intelligently mark queries as stale and potentially refetch them too!
-
-[//]: # 'Example'
 
 ```tsx
 // Invalidate every query in the cache
@@ -13,8 +10,6 @@ queryClient.invalidateQueries()
 // Invalidate every query with a key that starts with `todos`
 queryClient.invalidateQueries({ queryKey: ['todos'] })
 ```
-
-[//]: # 'Example'
 
 > Note: Where other libraries that use normalized caches would attempt to update local queries with the new data either imperatively or via schema inference, TanStack Query gives you the tools to avoid the manual labor that comes with maintaining normalized caches and instead prescribes **targeted invalidation, background-refetching and ultimately atomic updates**.
 
@@ -28,8 +23,6 @@ When a query is invalidated with `invalidateQueries`, two things happen:
 When using APIs like `invalidateQueries` and `removeQueries` (and others that support partial query matching), you can match multiple queries by their prefix, or get really specific and match an exact query. For information on the types of filters you can use, please see [Query Filters](../filters.md#query-filters).
 
 In this example, we can use the `todos` prefix to invalidate any queries that start with `todos` in their query key:
-
-[//]: # 'Example2'
 
 ```tsx
 import { useQuery, useQueryClient } from '@tanstack/react-query'
@@ -50,11 +43,7 @@ const todoListQuery = useQuery({
 })
 ```
 
-[//]: # 'Example2'
-
 You can even invalidate queries with specific variables by passing a more specific query key to the `invalidateQueries` method:
-
-[//]: # 'Example3'
 
 ```tsx
 queryClient.invalidateQueries({
@@ -74,11 +63,7 @@ const todoListQuery = useQuery({
 })
 ```
 
-[//]: # 'Example3'
-
 The `invalidateQueries` API is very flexible, so even if you want to **only** invalidate `todos` queries that don't have any more variables or subkeys, you can pass an `exact: true` option to the `invalidateQueries` method:
-
-[//]: # 'Example4'
 
 ```tsx
 queryClient.invalidateQueries({
@@ -99,11 +84,7 @@ const todoListQuery = useQuery({
 })
 ```
 
-[//]: # 'Example4'
-
 If you find yourself wanting **even more** granularity, you can pass a predicate function to the `invalidateQueries` method. This function will receive each `Query` instance from the query cache and allow you to return `true` or `false` for whether you want to invalidate that query:
-
-[//]: # 'Example5'
 
 ```tsx
 queryClient.invalidateQueries({
@@ -129,5 +110,3 @@ const todoListQuery = useQuery({
   queryFn: fetchTodoList,
 })
 ```
-
-[//]: # 'Example5'

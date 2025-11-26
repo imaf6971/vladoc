@@ -2,7 +2,6 @@
 id: testing
 title: Testing
 ---
-
 React Query works by means of hooks - either the ones we offer or custom ones that wrap around them.
 
 With React 17 or earlier, writing unit tests for these custom hooks can be done by means of the [React Hooks Testing Library](https://react-hooks-testing-library.com/) library.

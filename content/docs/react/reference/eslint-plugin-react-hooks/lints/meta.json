@@ -1,0 +1,22 @@
+{
+  "title": "Lints",
+  "pages": [
+    "component-hook-factories",
+    "config",
+    "error-boundaries",
+    "exhaustive-deps",
+    "gating",
+    "globals",
+    "immutability",
+    "incompatible-library",
+    "preserve-manual-memoization",
+    "purity",
+    "refs",
+    "rules-of-hooks",
+    "set-state-in-effect",
+    "set-state-in-render",
+    "static-components",
+    "unsupported-syntax",
+    "use-memo"
+  ]
+}

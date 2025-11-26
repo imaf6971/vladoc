@@ -2,7 +2,6 @@
 id: usePrefetchInfiniteQuery
 title: usePrefetchInfiniteQuery
 ---
-
 ```tsx
 usePrefetchInfiniteQuery(options)
 ```

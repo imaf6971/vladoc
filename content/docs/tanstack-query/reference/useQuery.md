@@ -2,7 +2,6 @@
 id: useQuery
 title: useQuery
 ---
-
 ```tsx
 const {
   data,

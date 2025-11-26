@@ -1,0 +1,13 @@
+{
+  "title": "React Compiler",
+  "pages": [
+    "configuration",
+    "compilationMode",
+    "gating",
+    "logger",
+    "panicThreshold",
+    "target",
+    "directives",
+    "compiling-libraries"
+  ]
+}

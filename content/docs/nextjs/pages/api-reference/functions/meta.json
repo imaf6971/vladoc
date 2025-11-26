@@ -1,0 +1,14 @@
+{
+  "title": "Functions",
+  "pages": [
+    "get-initial-props",
+    "get-server-side-props",
+    "get-static-paths",
+    "get-static-props",
+    "next-request",
+    "next-response",
+    "use-report-web-vitals",
+    "use-router",
+    "userAgent"
+  ]
+}

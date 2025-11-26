@@ -1,0 +1,10 @@
+{
+  "title": "Data fetching",
+  "pages": [
+    "get-static-props",
+    "get-static-paths",
+    "forms-and-mutations",
+    "get-server-side-props",
+    "client-side"
+  ]
+}

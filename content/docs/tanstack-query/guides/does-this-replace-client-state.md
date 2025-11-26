@@ -1,8 +1,7 @@
 ---
 id: does-this-replace-client-state
-title: Does TanStack Query replace Redux, MobX or other global state managers?
+title: 'Does TanStack Query replace Redux, MobX or other global state managers?'
 ---
-
 Well, let's start with a few important items:
 
 - TanStack Query is a **server-state** library, responsible for managing asynchronous operations between your server and client

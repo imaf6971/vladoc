@@ -2,7 +2,6 @@
 id: useInfiniteQuery
 title: useInfiniteQuery
 ---
-
 ```tsx
 const {
   fetchNextPage,

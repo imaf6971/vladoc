@@ -1,0 +1,12 @@
+{
+  "title": "Components",
+  "pages": [
+    "font",
+    "form",
+    "head",
+    "image",
+    "image-legacy",
+    "link",
+    "script"
+  ]
+}

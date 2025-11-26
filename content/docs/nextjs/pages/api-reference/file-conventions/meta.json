@@ -1,0 +1,9 @@
+{
+  "title": "File conventions",
+  "pages": [
+    "instrumentation",
+    "proxy",
+    "public-folder",
+    "src-folder"
+  ]
+}

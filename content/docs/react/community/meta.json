@@ -1,0 +1,14 @@
+{
+  "title": "Community",
+  "pages": [
+    "index",
+    "conferences",
+    "meetups",
+    "videos",
+    "docs-contributors",
+    "acknowledgements",
+    "versioning-policy"
+  ],
+  "root": true,
+  "description": "React community resources"
+}

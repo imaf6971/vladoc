@@ -1,0 +1,10 @@
+{
+  "title": "Directives",
+  "pages": [
+    "use-cache",
+    "use-cache-private",
+    "use-cache-remote",
+    "use-client",
+    "use-server"
+  ]
+}

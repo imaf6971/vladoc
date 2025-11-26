@@ -1,0 +1,23 @@
+{
+  "title": "Getting started",
+  "pages": [
+    "installation",
+    "project-structure",
+    "layouts-and-pages",
+    "linking-and-navigating",
+    "server-and-client-components",
+    "cache-components",
+    "fetching-data",
+    "updating-data",
+    "caching-and-revalidating",
+    "error-handling",
+    "css",
+    "images",
+    "fonts",
+    "metadata-and-og-images",
+    "route-handlers",
+    "proxy",
+    "deploying",
+    "upgrading"
+  ]
+}

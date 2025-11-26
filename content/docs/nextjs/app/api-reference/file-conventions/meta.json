@@ -1,0 +1,26 @@
+{
+  "title": "File conventions",
+  "pages": [
+    "default",
+    "dynamic-routes",
+    "error",
+    "forbidden",
+    "instrumentation",
+    "instrumentation-client",
+    "intercepting-routes",
+    "layout",
+    "loading",
+    "mdx-components",
+    "not-found",
+    "page",
+    "parallel-routes",
+    "proxy",
+    "public-folder",
+    "route",
+    "route-groups",
+    "route-segment-config",
+    "src-folder",
+    "template",
+    "unauthorized"
+  ]
+}

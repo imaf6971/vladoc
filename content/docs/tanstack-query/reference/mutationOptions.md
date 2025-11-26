@@ -2,7 +2,6 @@
 id: mutationOptions
 title: mutationOptions
 ---
-
 ```tsx
 mutationOptions({
   mutationFn,

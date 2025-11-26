@@ -1,0 +1,9 @@
+{
+  "title": "Static APIs",
+  "pages": [
+    "prerender",
+    "prerenderToNodeStream",
+    "resumeAndPrerender",
+    "resumeAndPrerenderToNodeStream"
+  ]
+}
